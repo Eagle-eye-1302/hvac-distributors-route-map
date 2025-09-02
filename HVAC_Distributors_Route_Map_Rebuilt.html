@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_9714c9eee2ab500c09e94554945b3eed {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_9714c9eee2ab500c09e94554945b3eed" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_9714c9eee2ab500c09e94554945b3eed = L.map(
+                "map_9714c9eee2ab500c09e94554945b3eed",
+                {
+                    center: [41.0, -77.0],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 6,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0218c203a7fb7e32016ab1e09683146a = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_9714c9eee2ab500c09e94554945b3eed);
+        
+    
+            var marker_cbbe14694cae5c59372dced6eda78bf1 = L.marker(
+                [39.6593, -75.566],
+                {}
+            ).addTo(map_9714c9eee2ab500c09e94554945b3eed);
+        
+    
+        var popup_ad9c63ca6ef265a92c410c721230d36f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_05dae82e7d2e5b872f1b2704761331e7 = $(`<div id="html_05dae82e7d2e5b872f1b2704761331e7" style="width: 100.0%; height: 100.0%;">New Castle, DE</div>`)[0];
+            popup_ad9c63ca6ef265a92c410c721230d36f.setContent(html_05dae82e7d2e5b872f1b2704761331e7);
+        
+
+        marker_cbbe14694cae5c59372dced6eda78bf1.bindPopup(popup_ad9c63ca6ef265a92c410c721230d36f)
+        ;
+
+        
+    
+    
+            marker_cbbe14694cae5c59372dced6eda78bf1.bindTooltip(
+                `<div>
+                     New Castle, DE
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3d8af5dcd0e2aa38d89fd781e85a218e = L.marker(
+                [40.2068, -75.099],
+                {}
+            ).addTo(map_9714c9eee2ab500c09e94554945b3eed);
+        
+    
+        var popup_16d580310e424588c7527b0a0539d6d4 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fde350a96491963c1bcc11fd4f995acc = $(`<div id="html_fde350a96491963c1bcc11fd4f995acc" style="width: 100.0%; height: 100.0%;">Warminster, PA</div>`)[0];
+            popup_16d580310e424588c7527b0a0539d6d4.setContent(html_fde350a96491963c1bcc11fd4f995acc);
+        
+
+        marker_3d8af5dcd0e2aa38d89fd781e85a218e.bindPopup(popup_16d580310e424588c7527b0a0539d6d4)
+        ;
+
+        
+    
+    
+            marker_3d8af5dcd0e2aa38d89fd781e85a218e.bindTooltip(
+                `<div>
+                     Warminster, PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7cab2f3a487b2d07906ffec931ed89e7 = L.marker(
+                [40.6084, -75.4902],
+                {}
+            ).addTo(map_9714c9eee2ab500c09e94554945b3eed);
+        
+    
+        var popup_3cc2d1623ff7ca79b674d05c7f726359 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_da40ac8cf761569913bad4b66ef3ad10 = $(`<div id="html_da40ac8cf761569913bad4b66ef3ad10" style="width: 100.0%; height: 100.0%;">Allentown, PA</div>`)[0];
+            popup_3cc2d1623ff7ca79b674d05c7f726359.setContent(html_da40ac8cf761569913bad4b66ef3ad10);
+        
+
+        marker_7cab2f3a487b2d07906ffec931ed89e7.bindPopup(popup_3cc2d1623ff7ca79b674d05c7f726359)
+        ;
+
+        
+    
+    
+            marker_7cab2f3a487b2d07906ffec931ed89e7.bindTooltip(
+                `<div>
+                     Allentown, PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_0bdd1a73801fa45e420eb4fab7c08f36 = L.marker(
+                [41.3259, -75.7899],
+                {}
+            ).addTo(map_9714c9eee2ab500c09e94554945b3eed);
+        
+    
+        var popup_275fb49693c8a3287f58d7384e73c2b4 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fda69eaa5ba6d81a3e19d67baf79181c = $(`<div id="html_fda69eaa5ba6d81a3e19d67baf79181c" style="width: 100.0%; height: 100.0%;">Pittston, PA</div>`)[0];
+            popup_275fb49693c8a3287f58d7384e73c2b4.setContent(html_fda69eaa5ba6d81a3e19d67baf79181c);
+        
+
+        marker_0bdd1a73801fa45e420eb4fab7c08f36.bindPopup(popup_275fb49693c8a3287f58d7384e73c2b4)
+        ;
+
+        
+    
+    
+            marker_0bdd1a73801fa45e420eb4fab7c08f36.bindTooltip(
+                `<div>
+                     Pittston, PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1543aa3a988ad9427e679ff39a0edaba = L.marker(
+                [40.1098, -76.5039],
+                {}
+            ).addTo(map_9714c9eee2ab500c09e94554945b3eed);
+        
+    
+        var popup_fd8d1d594bde00ba73bed3c4730ec76b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b952688e7dd9d6b00999fcb944b11a27 = $(`<div id="html_b952688e7dd9d6b00999fcb944b11a27" style="width: 100.0%; height: 100.0%;">Mount Joy, PA</div>`)[0];
+            popup_fd8d1d594bde00ba73bed3c4730ec76b.setContent(html_b952688e7dd9d6b00999fcb944b11a27);
+        
+
+        marker_1543aa3a988ad9427e679ff39a0edaba.bindPopup(popup_fd8d1d594bde00ba73bed3c4730ec76b)
+        ;
+
+        
+    
+    
+            marker_1543aa3a988ad9427e679ff39a0edaba.bindTooltip(
+                `<div>
+                     Mount Joy, PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_c99254202968e045f612519efffee5e8 = L.marker(
+                [40.2732, -76.8867],
+                {}
+            ).addTo(map_9714c9eee2ab500c09e94554945b3eed);
+        
+    
+        var popup_71b914c8c4f7e805a3180ba608b3d3fd = L.popup({"maxWidth": "100%"});
+
+        
+            var html_de41d77e2ddbd3d618fb8638a658f41a = $(`<div id="html_de41d77e2ddbd3d618fb8638a658f41a" style="width: 100.0%; height: 100.0%;">Harrisburg, PA</div>`)[0];
+            popup_71b914c8c4f7e805a3180ba608b3d3fd.setContent(html_de41d77e2ddbd3d618fb8638a658f41a);
+        
+
+        marker_c99254202968e045f612519efffee5e8.bindPopup(popup_71b914c8c4f7e805a3180ba608b3d3fd)
+        ;
+
+        
+    
+    
+            marker_c99254202968e045f612519efffee5e8.bindTooltip(
+                `<div>
+                     Harrisburg, PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_c7c26ca241a34afb7b87fb9babf674d3 = L.marker(
+                [40.7934, -77.86],
+                {}
+            ).addTo(map_9714c9eee2ab500c09e94554945b3eed);
+        
+    
+        var popup_954ff5b0d5c16dd0bdda617a74415ec5 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_7ba1a5389e014e7665b78b4fd7b57f43 = $(`<div id="html_7ba1a5389e014e7665b78b4fd7b57f43" style="width: 100.0%; height: 100.0%;">State College, PA</div>`)[0];
+            popup_954ff5b0d5c16dd0bdda617a74415ec5.setContent(html_7ba1a5389e014e7665b78b4fd7b57f43);
+        
+
+        marker_c7c26ca241a34afb7b87fb9babf674d3.bindPopup(popup_954ff5b0d5c16dd0bdda617a74415ec5)
+        ;
+
+        
+    
+    
+            marker_c7c26ca241a34afb7b87fb9babf674d3.bindTooltip(
+                `<div>
+                     State College, PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_c39723d55acd4aae1520f99599862f53 = L.marker(
+                [40.2401, -79.5745],
+                {}
+            ).addTo(map_9714c9eee2ab500c09e94554945b3eed);
+        
+    
+        var popup_66d774922281e96a23b268b7fc846060 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3d52ebab6b5fff52b31ad25af56c2c48 = $(`<div id="html_3d52ebab6b5fff52b31ad25af56c2c48" style="width: 100.0%; height: 100.0%;">Youngwood, PA</div>`)[0];
+            popup_66d774922281e96a23b268b7fc846060.setContent(html_3d52ebab6b5fff52b31ad25af56c2c48);
+        
+
+        marker_c39723d55acd4aae1520f99599862f53.bindPopup(popup_66d774922281e96a23b268b7fc846060)
+        ;
+
+        
+    
+    
+            marker_c39723d55acd4aae1520f99599862f53.bindTooltip(
+                `<div>
+                     Youngwood, PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e6d74cca5625ea4cba441a75de2c656f = L.marker(
+                [40.4406, -79.9959],
+                {}
+            ).addTo(map_9714c9eee2ab500c09e94554945b3eed);
+        
+    
+        var popup_338cc8b9d3e9002db201f67e82bf7294 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_cc7fc049b8c2c85a05346e28023c317f = $(`<div id="html_cc7fc049b8c2c85a05346e28023c317f" style="width: 100.0%; height: 100.0%;">Pittsburgh, PA</div>`)[0];
+            popup_338cc8b9d3e9002db201f67e82bf7294.setContent(html_cc7fc049b8c2c85a05346e28023c317f);
+        
+
+        marker_e6d74cca5625ea4cba441a75de2c656f.bindPopup(popup_338cc8b9d3e9002db201f67e82bf7294)
+        ;
+
+        
+    
+    
+            marker_e6d74cca5625ea4cba441a75de2c656f.bindTooltip(
+                `<div>
+                     Pittsburgh, PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2e248448eb62f716c9206462ea7bfb9e = L.marker(
+                [38.894, -77.4311],
+                {}
+            ).addTo(map_9714c9eee2ab500c09e94554945b3eed);
+        
+    
+        var popup_6edf67ecab94371572e49e4073c2d730 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_dc63d263d8cfbfac5a86d2a3166ab079 = $(`<div id="html_dc63d263d8cfbfac5a86d2a3166ab079" style="width: 100.0%; height: 100.0%;">Chantilly, VA</div>`)[0];
+            popup_6edf67ecab94371572e49e4073c2d730.setContent(html_dc63d263d8cfbfac5a86d2a3166ab079);
+        
+
+        marker_2e248448eb62f716c9206462ea7bfb9e.bindPopup(popup_6edf67ecab94371572e49e4073c2d730)
+        ;
+
+        
+    
+    
+            marker_2e248448eb62f716c9206462ea7bfb9e.bindTooltip(
+                `<div>
+                     Chantilly, VA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5b8ef23b22b7dc7216347649c7f95cd5 = L.marker(
+                [39.149, -76.7752],
+                {}
+            ).addTo(map_9714c9eee2ab500c09e94554945b3eed);
+        
+    
+        var popup_dcdeeed3c97ef4174874d33201e8cfb4 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3ede1aad3035c384b536873a21cf17c1 = $(`<div id="html_3ede1aad3035c384b536873a21cf17c1" style="width: 100.0%; height: 100.0%;">Jessup, MD</div>`)[0];
+            popup_dcdeeed3c97ef4174874d33201e8cfb4.setContent(html_3ede1aad3035c384b536873a21cf17c1);
+        
+
+        marker_5b8ef23b22b7dc7216347649c7f95cd5.bindPopup(popup_dcdeeed3c97ef4174874d33201e8cfb4)
+        ;
+
+        
+    
+    
+            marker_5b8ef23b22b7dc7216347649c7f95cd5.bindTooltip(
+                `<div>
+                     Jessup, MD
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_02fd443cee05079aaa4f98c4320ff000 = L.marker(
+                [43.0481, -76.1474],
+                {}
+            ).addTo(map_9714c9eee2ab500c09e94554945b3eed);
+        
+    
+        var popup_ded764997d92998d5190eeeeadd87a03 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fb431769ffd01bee2405ba23920b5e7f = $(`<div id="html_fb431769ffd01bee2405ba23920b5e7f" style="width: 100.0%; height: 100.0%;">Syracuse, NY</div>`)[0];
+            popup_ded764997d92998d5190eeeeadd87a03.setContent(html_fb431769ffd01bee2405ba23920b5e7f);
+        
+
+        marker_02fd443cee05079aaa4f98c4320ff000.bindPopup(popup_ded764997d92998d5190eeeeadd87a03)
+        ;
+
+        
+    
+    
+            marker_02fd443cee05079aaa4f98c4320ff000.bindTooltip(
+                `<div>
+                     Syracuse, NY
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_ef32f3c1b773fa0053de33d43d29a91f = L.marker(
+                [43.1566, -77.6088],
+                {}
+            ).addTo(map_9714c9eee2ab500c09e94554945b3eed);
+        
+    
+        var popup_aa3dff19b623fb170d8e02ba6d036d04 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fdc06ff519cd39b7dd2ee6c84579a518 = $(`<div id="html_fdc06ff519cd39b7dd2ee6c84579a518" style="width: 100.0%; height: 100.0%;">Rochester, NY</div>`)[0];
+            popup_aa3dff19b623fb170d8e02ba6d036d04.setContent(html_fdc06ff519cd39b7dd2ee6c84579a518);
+        
+
+        marker_ef32f3c1b773fa0053de33d43d29a91f.bindPopup(popup_aa3dff19b623fb170d8e02ba6d036d04)
+        ;
+
+        
+    
+    
+            marker_ef32f3c1b773fa0053de33d43d29a91f.bindTooltip(
+                `<div>
+                     Rochester, NY
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d28fd083633c7b46993d576784b4c2ba = L.marker(
+                [43.0203, -78.8803],
+                {}
+            ).addTo(map_9714c9eee2ab500c09e94554945b3eed);
+        
+    
+        var popup_934e4922cb1380539a7b25b660ae9a78 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d34c6f7aaa5a6312fd82970732659740 = $(`<div id="html_d34c6f7aaa5a6312fd82970732659740" style="width: 100.0%; height: 100.0%;">Buffalo/Tonawanda, NY</div>`)[0];
+            popup_934e4922cb1380539a7b25b660ae9a78.setContent(html_d34c6f7aaa5a6312fd82970732659740);
+        
+
+        marker_d28fd083633c7b46993d576784b4c2ba.bindPopup(popup_934e4922cb1380539a7b25b660ae9a78)
+        ;
+
+        
+    
+    
+            marker_d28fd083633c7b46993d576784b4c2ba.bindTooltip(
+                `<div>
+                     Buffalo/Tonawanda, NY
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_70d6a791af650c96aea7ba8755a23fea = L.polyline(
+                [[39.6593, -75.566], [40.2068, -75.099], [40.6084, -75.4902], [41.3259, -75.7899], [40.1098, -76.5039], [40.2732, -76.8867], [40.7934, -77.86], [40.2401, -79.5745], [40.4406, -79.9959], [38.894, -77.4311], [39.149, -76.7752], [43.0481, -76.1474], [43.1566, -77.6088], [43.0203, -78.8803], [39.6593, -75.566]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_9714c9eee2ab500c09e94554945b3eed);
+        
+</script>
+</html>
